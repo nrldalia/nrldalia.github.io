@@ -66,6 +66,8 @@
       border-radius: .6rem;
     }
     .card { background: white; }
+    .dashboard-gallery { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
+    .dashboard-gallery figure { min-width: 0; }
     figure { margin: 0; }
     img { display: block; width: 100%; height: auto; border-radius: .3rem; }
     figcaption { margin-top: .4rem; color: var(--muted); font-size: .9rem; }
@@ -75,7 +77,7 @@
     aside h3:not(:first-child) { margin-top: 1.4rem; }
     footer { background: var(--tint); }
     @media (max-width: 760px) {
-      .featured, .cards, .experience { grid-template-columns: 1fr; }
+      .featured, .cards, .experience, .dashboard-gallery { grid-template-columns: 1fr; }
     }
   </style>
 </head>
@@ -112,18 +114,22 @@
         <h2>Selected projects</h2>
         <article class="featured">
           <div>
-            <h3>FlowTrade Logistics</h3>
-            <p class="label">Power BI · DAX · Data modelling</p>
-            <p>A three-page report on delivery performance, recorded delays, and freight profitability across 600 synthetic shipments.</p>
-            <a href="https://github.com/nrldalia/data-science-analytics-portfolio/tree/main/03_visualisation/FlowTrade%20Logistic">View dashboard project</a>
+            <h3>FlowTrade Logistics — Business Intelligence &amp; Risk Analytics</h3>
+            <p class="label">Power BI · DAX · Data modelling · Risk screening</p>
+            <p>A four-page interactive report covering executive overview, operational performance, freight financial performance and risk assessment across 600 synthetic shipments, six carriers and three transport modes.</p>
+            <p><strong>Key finding:</strong> 124 shipments (20.67%) were flagged for review, representing $197.9K in associated revenue, despite no individual loss-making shipments.</p>
+            <p>Rule-based screening prioritises carrier risks and shipment exceptions, with recommended review actions. Thresholds are illustrative; flagged revenue is exposure, not loss.</p>
+            <a href="https://github.com/nrldalia/data-science-analytics-portfolio/tree/main/03_visualisation/FlowTrade%20Logistic">View dashboard project and methodology</a>
           </div>
           <figure>
-            <img
-              src="https://raw.githubusercontent.com/nrldalia/data-science-analytics-portfolio/main/03_visualisation/FlowTrade%20Logistic/01_executive_overview.png"
-              alt="Power BI executive overview showing shipment, delivery, delay, revenue, and profit metrics"
-              width="1888" height="1064">
-            <figcaption>Executive overview using synthetic freight data</figcaption>
+            <a href="https://raw.githubusercontent.com/nrldalia/data-science-analytics-portfolio/main/03_visualisation/FlowTrade%20Logistic/04_risk_assessment.png"><img src="https://raw.githubusercontent.com/nrldalia/data-science-analytics-portfolio/main/03_visualisation/FlowTrade%20Logistic/04_risk_assessment.png" alt="Risk assessment dashboard with carrier risk matrix, flagged shipment register and revenue concentration" loading="lazy"></a>
+            <figcaption>Risk assessment and exception monitoring using synthetic freight data</figcaption>
           </figure>
+          <div class="dashboard-gallery">
+            <figure><a href="https://raw.githubusercontent.com/nrldalia/data-science-analytics-portfolio/main/03_visualisation/FlowTrade%20Logistic/01_executive_overview.png"><img src="https://raw.githubusercontent.com/nrldalia/data-science-analytics-portfolio/main/03_visualisation/FlowTrade%20Logistic/01_executive_overview.png" alt="Executive overview dashboard" loading="lazy"></a><figcaption>Executive overview</figcaption></figure>
+            <figure><a href="https://raw.githubusercontent.com/nrldalia/data-science-analytics-portfolio/main/03_visualisation/FlowTrade%20Logistic/02_operational_performance.png"><img src="https://raw.githubusercontent.com/nrldalia/data-science-analytics-portfolio/main/03_visualisation/FlowTrade%20Logistic/02_operational_performance.png" alt="Operational performance dashboard" loading="lazy"></a><figcaption>Operational performance</figcaption></figure>
+            <figure><a href="https://raw.githubusercontent.com/nrldalia/data-science-analytics-portfolio/main/03_visualisation/FlowTrade%20Logistic/03_freight_financial_performance.png"><img src="https://raw.githubusercontent.com/nrldalia/data-science-analytics-portfolio/main/03_visualisation/FlowTrade%20Logistic/03_freight_financial_performance.png" alt="Freight financial performance dashboard" loading="lazy"></a><figcaption>Freight financial performance</figcaption></figure>
+          </div>
         </article>
 
         <div class="cards">
