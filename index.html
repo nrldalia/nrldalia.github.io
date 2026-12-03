@@ -59,7 +59,7 @@
     }
     .featured, .experience { grid-template-columns: 1fr 1fr; }
     .featured { align-items: center; background: var(--tint); }
-    .cards { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .card, .featured, aside {
       padding: 1.25rem;
       border: 1px solid var(--border);
@@ -140,10 +140,16 @@
             <a href="https://github.com/nrldalia/data-science-analytics-portfolio/tree/main/data-flow-hub">View DataFlow Hub</a>
           </article>
           <article class="card">
-            <h3>Weather Analytics Pipeline</h3>
-            <p class="label">Python · pandas · Matplotlib</p>
-            <p>Analyses historical temperatures in Melbourne and turns published METMalaysia forecasts into charts, CSV summaries, and PDF reports.</p>
-            <a href="https://github.com/nrldalia/data-science-analytics-portfolio/tree/main/01_weather_pipeline">View weather workflows</a>
+            <h3>Melbourne Historical Weather Analytics</h3>
+            <p class="label">Python · pandas · Statistics · Time-series analysis</p>
+            <p>Analyses 3,650 daily minimum temperature observations from 1981–1990, identifies missing calendar dates and explores seasonality and rolling averages.</p>
+            <a href="https://github.com/nrldalia/data-science-analytics-portfolio/tree/main/01_weather_pipeline/Melbourne">View Melbourne project</a>
+          </article>
+          <article class="card">
+            <h3>Malaysia Weather Intelligence Pipeline</h3>
+            <p class="label">Python · REST API · Data validation · Reporting automation</p>
+            <p>Processes published METMalaysia forecasts into validated CSV, charts and PDF reports. The documented snapshot covers 12,390 records across 2,065 locations, with 95.88% geographic mapping coverage.</p>
+            <a href="https://github.com/nrldalia/data-science-analytics-portfolio/tree/main/01_weather_pipeline/METMalaysia">View Malaysia project</a>
           </article>
           <article class="card">
             <h3>Applied Machine Learning</h3>
